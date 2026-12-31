@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ทดสอบแจ้งเตือน</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+body{font-family:system-ui,sans-serif;max-width:480px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1c2733;background:#fff}
+h1{font-size:22px}button{display:block;width:100%;min-height:52px;margin:12px 0;border:0;border-radius:10px;font-size:17px;font-weight:600;background:#1f3a5f;color:#fff}
+button:disabled{opacity:.5}#copy,#share{background:#e6edf5;color:#1f3a5f}
+#status{padding:12px;border-radius:10px;background:#f1f4f8;white-space:pre-wrap;overflow-wrap:anywhere}
+textarea{width:100%;height:120px;box-sizing:border-box;font-size:12px}[hidden]{display:none!important}
+</style></head><body>
+<h1>ทดสอบแจ้งเตือน</h1>
+<p id="ios" hidden>iPhone: กดปุ่มแชร์ใน Safari แล้วเลือก "เพิ่มไปยังหน้าจอโฮม" จากนั้นเปิดจากไอคอนที่ได้</p>
+<button id="on">เปิดแจ้งเตือน</button>
+<div id="status" role="status">ยังไม่ได้เปิดแจ้งเตือน</div>
+<div id="out" hidden>
+<p>Token ของเครื่องนี้</p><textarea id="token" readonly></textarea>
+<button id="copy">คัดลอก token</button><button id="share">ส่ง token ไปเครื่องอื่น</button></div>
+<script src="config.js"></script>
+<script src="firebase-app-compat.js"></script>
+<script src="firebase-messaging-compat.js"></script>
+<script src="app.js"></script></body></html>
